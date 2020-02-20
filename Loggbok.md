@@ -20,3 +20,5 @@ Insåg att jag inte ska har 'profil' i mitt ER-diagram då jag redan har 'använ
 
 ## 20/02 2020 
 Idag började jag med att skiva en projektbeskrivning på github då jag märkte att jag hade missat det. Jag skrev en relativt förenklad och kort beskrivning, men planerar att utöka den senare. 
+
+Jag har även kollat på presentationen för loginsystem för att fortsätta på den koden jag redan har skrivit. 
