@@ -22,3 +22,7 @@ Insåg att jag inte ska har 'profil' i mitt ER-diagram då jag redan har 'använ
 Idag började jag med att skiva en projektbeskrivning på github då jag märkte att jag hade missat det. Jag skrev en relativt förenklad och kort beskrivning, men planerar att utöka den senare. 
 
 Jag har även kollat på presentationen för loginsystem för att fortsätta på den koden jag redan har skrivit. 
+Sedan skapade jag en model.rb fil där jag ska ha min kod gällande databasinteraktion, validering och authentication.   
+
+Jag ändrade mitt ER-diagram då den ej var korrekt. Jag hade tidigare kopplat relation till relation vilket ej fungerar. Utöver det hade jag förvirrat mig själv med något typ av flödesschema och hade skrivit med "logga in" och "skapa konto". Det var även kardinalitet som fattades och en relationstabell. Jag la till detta och ändrade ER-dagramets flöde lite. 
+![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NyERdiagram.JPG?raw=true) 
