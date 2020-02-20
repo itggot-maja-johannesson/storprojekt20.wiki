@@ -17,3 +17,6 @@ Jag har skapat några av de routes som ska finnas på webbsidan. (/,/login, /reg
 Till sist så har jag skrivit mer på min kravspec, både krav och önskemål
 
 Insåg att jag inte ska har 'profil' i mitt ER-diagram då jag redan har 'användare'
+
+## 20/02 2020 
+Idag började jag med att skiva en projektbeskrivning på github då jag märkte att jag hade missat det. Jag skrev en relativt förenklad och kort beskrivning, men planerar att utöka den senare. 
