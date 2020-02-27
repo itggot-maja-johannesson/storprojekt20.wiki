@@ -25,4 +25,11 @@ Jag har även kollat på presentationen för loginsystem för att fortsätta på
 Sedan skapade jag en model.rb fil där jag ska ha min kod gällande databasinteraktion, validering och authentication.   
 
 Jag ändrade mitt ER-diagram då den ej var korrekt. Jag hade tidigare kopplat relation till relation vilket ej fungerar. Utöver det hade jag förvirrat mig själv med något typ av flödesschema och hade skrivit med "logga in" och "skapa konto". Det var även kardinalitet som fattades och en relationstabell. Jag la till detta och ändrade ER-dagramets flöde lite. 
-![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NyERdiagram.JPG?raw=true) 
+![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NyERdiagram.JPG?raw=true)
+
+## 27/02 2020
+Idag har jag fortsatt på mitt "logg in" och "skapa konto" system. Då har jag försökt att koda så att valideringen fungerar som den ska och att man ska kunna skapa ett konto och logga in. Jag har fortfarande inte fått det att funka då de nya användarnamnen och lösenord inte läggs till i databasen. Detta tror jag beror på att jag länkat fel någonstans eller att jag bara skrivit syntax eller missat någon rad kod som är nödvändig. 
+
+Jag har även gjort så att det nu fungerar att stylea webbapplikationen med css. När jag inspekterade sidan, klickade jag i "disable" eftersom att jag inte hade gjort det tidigare. För mig fungerade det fortfarande inte när jag gjorde så. Jag märkte att jag hade även glömt att länka in css:en i layout.slim filen och gjorde därför det.
+
+Till sist har jag läst lite om syntaxen för slim.  
