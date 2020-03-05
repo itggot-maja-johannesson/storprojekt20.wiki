@@ -37,4 +37,6 @@ Till sist har jag läst lite om syntaxen för slim.
 ## 05/03 2020
 Idag har jag fått feedback av Jon på min kod i projektet. Jag hade sedan förra veckan inte fått post('/register') routern att fungera som den ska. Feeedbacken jag fick var att ändra några variabelnamn, då vi kom fram till att de inte stämde exakt överens med namnen på tabellerna i databasen. Exempelvis hade jag döpt en variabel till "users" istället för "User", efter jag andrade detta och några andra småfel, fungerade registreringen. 
 
+Jag har även gjort sidorna tydligare med titlar och skapat en nav med länkar till de olika sidorna på webbapplikationen. T.ex. "Your account", "search", "Posts", osv. Dessa länkar leder inte till de rätta sidorna än så länge, men planerar att ändra på det nästa gång. I css:n har jag även ändrat olika "boxar" till olika färger, för att enkelt kunna se när jag gör ändringar. 
+
    
