@@ -33,3 +33,8 @@ Idag har jag fortsatt på mitt "logg in" och "skapa konto" system. Då har jag f
 Jag har även gjort så att det nu fungerar att stylea webbapplikationen med css. När jag inspekterade sidan, klickade jag i "disable" eftersom att jag inte hade gjort det tidigare. För mig fungerade det fortfarande inte när jag gjorde så. Jag märkte att jag hade även glömt att länka in css:en i layout.slim filen och gjorde därför det.
 
 Till sist har jag läst lite om syntaxen för slim.  
+
+## 05/03 2020
+Idag har jag fått feedback av Jon på min kod i projektet. Jag hade sedan förra veckan inte fått post('/register') routern att fungera som den ska. Feeedbacken jag fick var att ändra några variabelnamn, då vi kom fram till att de inte stämde exakt överens med namnen på tabellerna i databasen. Exempelvis hade jag döpt en variabel till "users" istället för "User", efter jag andrade detta och några andra småfel, fungerade registreringen. 
+
+   
