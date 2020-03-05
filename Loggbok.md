@@ -39,4 +39,4 @@ Idag har jag fått feedback av Jon på min kod i projektet. Jag hade sedan förr
 
 Jag har även gjort sidorna tydligare med titlar och skapat en nav med länkar till de olika sidorna på webbapplikationen. T.ex. "Your account", "search", "Posts", osv. Dessa länkar leder inte till de rätta sidorna än så länge, men planerar att ändra på det nästa gång. I css:n har jag även ändrat olika "boxar" till olika färger, för att enkelt kunna se när jag gör ändringar. 
 
-   
+Det som gick bra var att stylea i css:n. Det som gick mindre bra var att jag inte verkar få riktigt rätt input i databasen, då det står "null" på username och id. Jag hann inte felsöka hela koden för att se vad problemet låg någonstans. Nästa gång ska jag försöka lösa det och även få log in-routern att fungera. 
