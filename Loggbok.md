@@ -40,3 +40,8 @@ Idag har jag fått feedback av Jon på min kod i projektet. Jag hade sedan förr
 Jag har även gjort sidorna tydligare med titlar och skapat en nav med länkar till de olika sidorna på webbapplikationen. T.ex. "Your account", "search", "Posts", osv. Dessa länkar leder inte till de rätta sidorna än så länge, men planerar att ändra på det nästa gång. I css:n har jag även ändrat olika "boxar" till olika färger, för att enkelt kunna se när jag gör ändringar. 
 
 Det som gick bra var att stylea i css:n. Det som gick mindre bra var att jag inte verkar få riktigt rätt input i databasen, då det står "null" på username och id. Jag hann inte felsöka hela koden för att se vad problemet låg någonstans. Nästa gång ska jag försöka lösa det och även få log in-routern att fungera. 
+
+## 19/03 2020
+Idag har jag ändrat så att när man skapar ett konto så redirectas man till post-sidan på blocket, istället för att komma till "logga in". Jag har även fortsatt med login-funktionen, men har inte ännu riktigt lyckats med det. 
+
+Jag har även lagt in en sökruta längst upp i nav, men har ännu inte gjort så att den är användbar än. Om man trycker på "Post" knappen i nav så kommer man till sidan med inlägg. 
