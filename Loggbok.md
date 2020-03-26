@@ -45,3 +45,14 @@ Det som gick bra var att stylea i css:n. Det som gick mindre bra var att jag int
 Idag har jag ändrat så att när man skapar ett konto så redirectas man till post-sidan på blocket, istället för att komma till "logga in". Jag har även fortsatt med login-routen, men har inte ännu riktigt lyckats med att få funktionen att fungera. 
 
 Jag har även lagt in en sökruta längst upp i nav, men har ännu inte gjort så att den är användbar än. Om man trycker på "Post" knappen i nav så kommer man till sidan med inlägg. 
+
+## 26/03 2020
+På lektionen idag har jag fått register-routen att fungera som den ska. Jag gjorde detta genom att ändra på min databas (strukturen) och "inställningarna. Problemet innan var att endast lösenordet registrerades i databasen och användarnamnet och id:t blev "null". Jag löste det genom att välja "NN= not null" i alternativen till de olika fields:en. 
+
+Jag la även en till ruta i formuläret för att bekräfta lösenordet, så att man väljer rätt lösenord när man skapar ett konto. I app.rb kollr jag om första lösenordet stämmer överens med andra lösenordet. I så fall får man skapa ett konto och kommer till sidan på hemsidan med inlägg. 
+
+Jag har gjort så att det fungerar som det ska om lösenorden inte skulle stämma överens eller att användarnamnet redan är taget. Då blir det error och man redirectas tillbaka. 
+
+Tillsist har jag börjat på ett formulär för att skapa inlägg på sidan. Det jag inte har fått att fungera ännu är att man ska kunna välja flera kategorier i formuläret. Alltså så att man inte behöver ha flera "rutor" för flera kategorier, utan att man kan klicka i flera alternativ på en "ruta". 
+
+Nästa gång ska jag fortsätta med CRUD och uppdatera mitt ER-diagram så att strukturen stämmer helt överens med databasen och ändra texten till engelska. 
