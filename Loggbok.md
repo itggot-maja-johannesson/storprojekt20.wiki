@@ -64,3 +64,7 @@ Idag har jag arbetat mycket med att kunna skapa posts på sidan, och att de ska 
 Jag har även fått ordning på log in routen, och nu fungerar log in funktionen som den ska. Man kan bara skapa en post om man är inloggad och har ett användar-id. 
 
 Nästa gång har jag tänkt att få klart hur man skapar posts (CREATE) och har även tänkt att börja att jobba på att redigera och möjligtvis ta bort posts. 
+
+## 16/04 2020
+
+Jag har försökt få inläggen att visas på sidan men har tyvärr inte lyckats ännu. Har även ändrat på nav:en så att man enklare kan komma till startsidan och så att man även kan komma till en egen sida, just för ens account. 
