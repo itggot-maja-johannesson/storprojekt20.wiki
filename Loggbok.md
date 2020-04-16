@@ -56,3 +56,11 @@ Jag har gjort så att det fungerar som det ska om lösenorden inte skulle stämm
 Tillsist har jag börjat på ett formulär för att skapa inlägg på sidan. Det jag inte har fått att fungera ännu är att man ska kunna välja flera kategorier i formuläret. Alltså så att man inte behöver ha flera "rutor" för flera kategorier, utan att man kan klicka i flera alternativ på en "ruta". 
 
 Nästa gång ska jag fortsätta med CRUD och uppdatera mitt ER-diagram så att strukturen stämmer helt överens med databasen och ändra texten till engelska. 
+
+## 14/04 2020
+
+Idag har jag arbetat mycket med att kunna skapa posts på sidan, och att de ska läggas till i databasen. Än så länge läggs, titel, beskrivning, pris, användar-id och bild in i databasen när man skapar en post. Jag har inte fått det att fungera än att alla kategorier sparas. Posten "publiceras" inte på sidan än, men då den sparas i databasen ska det inte vara så svårt att läsa av databasen och visa posten. 
+
+Jag har även fått ordning på log in routen, och nu fungerar log in funktionen som den ska. Man kan bara skapa en post om man är inloggad och har ett användar-id. 
+
+Nästa gång har jag tänkt att få klart hur man skapar posts (CREATE) och har även tänkt att börja att jobba på att redigera och möjligtvis ta bort posts. 
