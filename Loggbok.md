@@ -93,4 +93,12 @@ Jag är nu i princip klar med webbapplikationen med lite undantag att jag inte f
 
 ## 25/04 2020
 
-Idag har jag lagt tiden på att strukturera koden efter MVC och är nästan klar. Jag ska imorgon fixa till det sista. Jag har även gjort ändringar i css:n för att enklare kunna använda webbapplikationen. Det ska jag också fortsätta med imorgon. Jag har även tänkt att försöka fixa problemet med fotot (när jag publicerar inlägg) om jag kan.   
+Idag har jag lagt tiden på att strukturera koden efter MVC och är nästan klar. Jag ska imorgon fixa till det sista. Jag har även gjort ändringar i css:n för att enklare kunna använda webbapplikationen. Det ska jag också fortsätta med imorgon. Jag har även tänkt att försöka fixa problemet med fotot (när jag publicerar inlägg) om jag kan.
+
+## 26/04 2020
+
+Idag har jag strukturerat koden helt och hållet efter MVC genom att t.ex. skriva om koden när jag använde session i model.rb, och istället använda det i app.rb. 
+
+Jag har även döpt om mina routes så att de följer RESTful routes. Ett ett exempel är att jag döpte om '/postlayout' och 'edit_post' till '/posts' och '/posts/edit/:id'
+
+Tillsist tog jag bort onödig kod och några slimfiler som jag inte använde. 
