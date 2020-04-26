@@ -68,3 +68,29 @@ Nästa gång har jag tänkt att få klart hur man skapar posts (CREATE) och har 
 ## 16/04 2020
 
 Jag har försökt få inläggen att visas på sidan men har tyvärr inte lyckats ännu. Har även ändrat på nav:en så att man enklare kan komma till startsidan och så att man även kan komma till en egen sida, just för ens account. 
+
+## 23/04 2020
+
+Idag har jag gjort klart routen för att visa redan existerande inlägg och även så att man kan publicera inlägg. Inläggen är synliga för alla, men det går ej att publicera ett inlägg om man inte är inloggad. Dessutom har jag lagt till en "delete"- och "edit"-knapp på inläggen. För att inte andra som inte har behörighet (äger inläggen) ska kunna radera eller redigera inläggen, så har jag gjort så att endast ägarna ser "delete"- och "edit"-knappen på sina inlägg. Detta gör det möjligt att ta bort eller redigera om man t.ex skrivit något fel. När man trycker på "edit"-knappen redirectas man till en ny sida '/edit_post/(nummer på post)' och där har gjort så att det du tidigare klickat och skrivit i är kvar på alla förutom kategorierna. Jag har haft lite problem med att få kategorierna att visas på inläggen och även att de fortfarande är i klickade när man redigerar inlägget. De finns dock i relationstabellen i databasen vilket betyder att delar av koden fungerar. Imorgon har jag tänkt att få det att fungera. 
+
+Har även lite problem med att bilden inte visas på webbsidan, även då bildfilens url hämtas och läggs i databasen och i en mapp i public mappen. 
+
+Jag började lite på en rout för att lägga till kommentarer på inläggen. Det har jag också tänkt att fortsätta men imorgon. 
+
+## 24/04 2020
+Jag började idag med att städa upp koden lite, och korta ner den. Jag tog bort kod som inte var nödvändig och text som jag endast kommenterat i koden. 
+
+Sedan började jag med att göra klart add_comment routen så att det nu är möjligt att kommentera. Det här är precis som att skapa inlägg, bara någonting du har tillgång till om du är inloggad. Sedan fortsatte jag med att göra det möjligt att ta bort sin kommentar, vilket är något endast personen som kommenterat kan göra. 
+
+Innan jag skrev koden till routsen, hade jag tänkt att jag behövde en relationstabell i databasen till kommentarerna, men sen kom jag på att det inte flera LIKADANA kommentarer på flera inlägg, utan flera OLIKA kommentarer på flera inlägg, och insåg därför att en relationstabell inte skulle vara nödvändig. Därför var jag tvungen att ändra i databasen. Alltså att ta bort relationstabellen och istället lägga till post_id i 'comments' tabellen. Det blev lite omständligt, så valde därför att göra en ny databas med de förändringarna (allt annat såg ut som innan) och sen ersätta den föregående med den nya databasen. 
+
+Det sista jag gjorde var att jag lyckades få lösa så att kategorierna både syntes i det man postar, men också att de fortfarande är i-klickade när man ska redigera inlägget. 
+
+Jag har även gjort ett nytt ER-diagram då jag insåg att jag tidigare i projektet missuppfattat lite hur det fungerar, plus att jag sedan dess har ändrat lite i databasen. Såhär ser det ut nu, och beskriver hur min webbapplikation hänger ihop: 
+![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NYTT_ER.JPG?raw=true)
+
+Jag är nu i princip klar med webbapplikationen med lite undantag att jag inte fått bilden att visas. Det jag nu har kvar är att ommöblera koden efter en MVC struktur för att kunna nå A på det kriteriet. Det ska jag göra imorgon. Jag har även tänkt att döpa om lite routes och variabler i koden för att man som utomstående ska förstå så bra som möjligt. 
+
+## 25/04 2020
+
+Idag har jag lagt tiden på att strukturera koden efter MVC och är nästan klar. Jag ska imorgon fixa till det sista. Jag har även gjort ändringar i css:n för att enklare kunna använda webbapplikationen. Det ska jag också fortsätta med imorgon. Jag har även tänkt att försöka fixa problemet med fotot (när jag publicerar inlägg) om jag kan.   
