@@ -102,3 +102,9 @@ Idag har jag strukturerat koden helt och hållet efter MVC genom att t.ex. skriv
 Jag har även döpt om mina routes så att de följer RESTful routes. Ett ett exempel är att jag döpte om '/postlayout' och 'edit_post' till '/posts' och '/posts/edit/:id'
 
 Tillsist tog jag bort onödig kod och några slimfiler som jag inte använde. 
+
+## 07/05 2020
+
+Den här lektionen har jag försökt att göra så att det ej går att försöka med för många lösenord för att logga in på ett användarnamn. Ännu har jag inte riktigt fått det att fungera. Den här funktionen ska finnas som säkerhet, då den minskar risken att någon obehörig kommer in på ens privata konto. Jag har även ändrat om all kod efter RESTful routes, och t.ex. ändrat '/posts/edit/:id' till '/posts/:id/edit'.
+
+Dessutom så har jag även lagt till mitt er-diagram i beskrivningen till mitt projekt. 
