@@ -6,5 +6,7 @@ Mitt mål är att utveckla en webbapplikation som fungerar som en typ av "Blocke
 
 Som ägare av inlägg och kommentarer ska man kunna ta bort det man själv har publicerat, men ingen utanför ska kunna göra detta. 
 
-Du som inte är inloggad kan inte heller kommentera eller publicera inlägg, utan kan endast se de inlägg(annonser) som finns på webbapplikationen. 
+Du som inte är inloggad kan inte heller kommentera eller publicera inlägg, utan kan endast se de inlägg som finns på webbapplikationen. 
+
+![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NYTT_ER.JPG?raw=true)
 
