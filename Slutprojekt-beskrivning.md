@@ -8,6 +8,6 @@ Som ägare av inlägg och kommentarer ska man kunna ta bort det man själv har p
 
 Du som inte är inloggad kan inte heller kommentera eller publicera inlägg, utan kan endast se de inlägg som finns på webbapplikationen. 
 
-ER-diagrammet för webbapplikationen: 
+### ER-diagrammet för webbapplikationen: 
 ![](https://github.com/itggot-maja-johannesson/storprojekt20/blob/master/Dokumentation/NYTT_ER.JPG?raw=true)
 
